@@ -1,0 +1,9 @@
+qiskit<1.0
+qiskit-aer<0.14
+cryptography>=42
+pycryptodome>=3.20
+numpy<2
+pandas
+scikit-learn
+matplotlib
+ipywidgets
